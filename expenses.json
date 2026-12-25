@@ -1,0 +1,14 @@
+[
+    {
+        "date": "2026-08-26",
+        "category": "Food",
+        "amount": 250.0,
+        "description": "Dinner"
+    },
+    {
+        "date": "2026-08-26",
+        "category": "Travel",
+        "amount": 120.0,
+        "description": "Bus"
+    }
+]
